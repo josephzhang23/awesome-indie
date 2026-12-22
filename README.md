@@ -87,6 +87,7 @@ bootstrapped.io 上用户提交的文章每周最佳文章摘要。由 [Darren S
 Ben Orenstein（Thoughtbot 的前增长/产品主管）以及 Derrick Reimer（Drip 的联合创始人），每周一次，探讨他们的 SaaS 业务。
 
 ### 演讲
+- [Image to Excel](https://imagetoexcel.io/) - Layout-aware AI OCR web tool that converts images, receipts, invoices, and scanned PDFs into structured Excel (`.xlsx`) and CSV tables.
 * [David Heinemeier Hansson at Startup School 08](https://www.youtube.com/watch?v=0CDXJ6bMkMY) 作者是 [David Heinemeier Hansson](https://twitter.com/dhh)
 Bootstrapping 相比被 VC 投资的创业公司，是更好的选择。
 * [Tyler Tringas on Storemapper and MicroSaaS](https://www.youtube.com/watch?v=i3d1asTrWUQ) by [Tyler Tringas](https://twitter.com/tylertringas)
