@@ -103,3 +103,7 @@ Bootstrapping 相比被 VC 投资的创业公司，是更好的选择。
 * [Talks from the MicroConf](https://vimeo.com/user12790628/videos)
 * [Talks from the BaconBizConf](http://baconbiz.com/)
 * [Talks from Business of Software](http://businessofsoftware.org/2016/07/all-talks-from-business-of-software-conferences-in-one-place-saas-software-talks/)
+
+### 工具
+* [WareRushAI](https://warerushai.com)
+面向独立电商卖家的一体化欧洲多渠道运营与 ERP 平台：实时多仓库存同步、60+ 欧洲快递打单、欧盟 VIES 自动开票与 AI 商品本地化，提供 0% 交易抽成免费版。
