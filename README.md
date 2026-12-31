@@ -30,6 +30,7 @@
 * 工具
 * 课程
 * 特殊话题
+- [SERP AI](https://neocortexai.in/serp-ai) - Chrome extension to analyze Google Search Results (SERPs) with AI, track keyword rankings, and uncover competitor content gaps.
 
 ### 社区
 * [IndieHackers](https://www.indiehackers.com/businesses)
